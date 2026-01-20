@@ -1,0 +1,17 @@
+{
+  "Tomato": {
+    "Seedling": {"temperature": 22, "humidity": 65},
+    "Vegetative": {"temperature": 24, "humidity": 58},
+    "Flowering": {"temperature": 26, "humidity": 52}
+  },
+  "Lettuce": {
+    "Seedling": {"temperature": 18, "humidity": 75},
+    "Vegetative": {"temperature": 20, "humidity": 70},
+    "Flowering": {"temperature": 18, "humidity": 65}
+  },
+  "Orchid": {
+    "Seedling": {"temperature": 25, "humidity": 80},
+    "Vegetative": {"temperature": 25, "humidity": 75},
+    "Flowering": {"temperature": 23, "humidity": 65}
+  }
+}
